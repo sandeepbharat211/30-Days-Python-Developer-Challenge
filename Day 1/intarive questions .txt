@@ -1,0 +1,20 @@
+1. Tell me about yourself.
+Good afternoon, sir /madam.
+My name is sandeep bharat
+i am from seoi madhay paredsh and curantly staying in hydrabad
+i have complite my master of computer applications(MCA) from rdvv jabalpur in 2026 with a CGPA of 7.36 
+i also compalted my bechaler of computer of application(BCA) in makhan lala national uivarsity bhopal.
+i have complited full stack devlapment internship from vijarj infotech salution jabalpur.
+whare i workeed resume bilder web aaplicaation devlaped useing python django html css and java script with database intigration
+
+i have khowalage of python , djang, reast api , flask ,fast api, html, css, javascript, bootstrap, mysql, mongodb, 
+
+i builde on projects resume builder
+usere create reseme with castmisable templet and manage  ad dowanlode pdf formate mai ferture manage resume  admin panal ai content suggentionusing gogle geminai
+
+2. Why do you want to become a Python Developer?
+i have a khowalege of python django ... i workd on real wolde that khowalge and growe fropdesanly and learn new tecnolage and bild a crear. 
+
+
+What did you learn in Python today?
+today i learned python fundamental data type varibales and practise codeing and implient 

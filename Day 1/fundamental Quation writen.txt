@@ -1,0 +1,34 @@
+1. What is a variable in Python?
+variable is cantaner that is store a valuse in a memorey
+
+Correct interview answer:
+
+"A variable is a named reference used to store a value in Python. It allows us to access and manipulate data in a program."
+
+2. Explain the difference between list and tuple
+list and tuple is a callection data type in python.
+list is muteble tuble are inmutable.
+list are use [] and tuble are use ()
+
+Correct interview answer:
+
+"Both list and tuple are collection data types in Python. A list is mutable, which means we can modify its elements after creation. A tuple is immutable, which means we cannot modify its elements after creation. Lists use square brackets, while tuples use parentheses."
+
+3. What is the difference between = and ==?
+= is use assine valuses
+ex. a = 10
+== is use to campare two valuse
+ex. a = 10
+    b = 10
+	a == b
+	
+Correct answer:
+
+"= is an assignment operator used to assign a value to a variable. == is a comparison operator used to compare two values. It returns True or False."
+
+4. What is type casting?
+type casting is change to data type in useing type convartion funcation.
+
+Correct interview answer:
+
+"Type casting is the process of converting a value from one data type to another data type using built-in functions such as int(), float(), and str()."
